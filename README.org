@@ -1,0 +1,8 @@
+-*- mode: org; -*-
+
+#+TITLE: sorg - search and store tasks in org mode todo format
+#+AUTHOR: Fabio Kleis
+#+DATE: 2026-07-16
+#+DESCRIPTION: app to search and store tasks in todos supporting org mode format
+
+sorg it's an application to import tasks from todo/boards apps, e.g jira, in org mode todos format.
